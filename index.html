@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">✦</div>
+            <h1>AI Prompt Quality Checker</h1>
+            <p>
+                Evaluate your AI prompts and improve your prompt
+                engineering skills.
+            </p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Left Side: Prompt Input -->
+            <section class="card input-section">
+
+                <h2>✍️ Enter Your Prompt</h2>
+
+                <p class="description">
+                    Write or paste your AI prompt below to analyze
+                    its quality.
+                </p>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Example: Act as an experienced teacher. Explain artificial intelligence to college students using simple examples. Keep the explanation under 500 words and present it in bullet points..."
+                ></textarea>
+
+                <div class="button-group">
+
+                    <button id="checkBtn" class="primary-btn">
+                        🔍 Check Prompt
+                    </button>
+
+                    <button id="sampleBtn" class="sample-btn">
+                        📄 Load Sample
+                    </button>
+
+                    <button id="clearBtn" class="clear-btn">
+                        ↻ Clear
+                    </button>
+
+                </div>
+
+                <div id="errorMessage" class="error-message"></div>
+
+                <div class="tips">
+                    <h3>💡 Prompt Writing Tips</h3>
+                    <ul>
+                        <li>Define a clear role for the AI.</li>
+                        <li>Explain exactly what you want.</li>
+                        <li>Provide sufficient context.</li>
+                        <li>Mention important constraints.</li>
+                        <li>Specify your expected output format.</li>
+                    </ul>
+                </div>
+
+            </section>
+
+            <!-- Right Side: Analysis Results -->
+            <section class="card results-section">
+
+                <h2>📊 Analysis Results</h2>
+
+                <p class="description">
+                    Your prompt quality analysis will appear here.
+                </p>
+
+                <!-- Score -->
+                <div class="score-container">
+
+                    <div class="score-circle">
+                        <span id="score">0</span>
+                        <small>/ 100</small>
+                    </div>
+
+                    <h3 id="rating">Not Analyzed</h3>
+
+                    <p id="ratingDescription">
+                        Enter a prompt and click Check Prompt.
+                    </p>
+
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-container">
+
+                    <div class="progress-info">
+                        <span>Prompt Quality Score</span>
+                        <span id="progressText">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+
+                </div>
+
+                <!-- Component Checklist -->
+                <div class="component-section">
+
+                    <h3>Prompt Components</h3>
+
+                    <div id="componentResults">
+
+                        <div class="component-item neutral">
+                            <span>Role</span>
+                            <span>Not checked</span>
+                        </div>
+
+                        <div class="component-item neutral">
+                            <span>Task</span>
+                            <span>Not checked</span>
+                        </div>
+
+                        <div class="component-item neutral">
+                            <span>Context</span>
+                            <span>Not checked</span>
+                        </div>
+
+                        <div class="component-item neutral">
+                            <span>Constraints</span>
+                            <span>Not checked</span>
+                        </div>
+
+                        <div class="component-item neutral">
+                            <span>Output Format</span>
+                            <span>Not checked</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Suggestions -->
+                <div class="suggestions-section">
+
+                    <h3>🚀 Improvement Suggestions</h3>
+
+                    <div id="suggestions">
+                        <p class="suggestion-placeholder">
+                            Suggestions will appear after analyzing
+                            your prompt.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                AI Prompt Quality Checker | Built for Students
+                <br>
+                Learn • Practice • Improve
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
